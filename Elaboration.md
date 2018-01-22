@@ -21,3 +21,12 @@ The Series Diagram is a time representation of objects and their interactions. S
 Represents the flow of actions that take place in the system, what activities can be done at the same time, and when there are alternative paths: conditions, decision points, and parallel execution of actions. It records a specific business process or the dynamics of a group of objects. 
 
 ![activity diagram 1st](https://user-images.githubusercontent.com/33668598/35242536-86e32894-ffc2-11e7-8888-e8e09685523b.png)
+# Statechart diagram(1st edition)
+State machine diagrams are used for a class to model the dynamic behavior of the objects of a class and how their status changes as event feedback. A state machine diagram depicts the system as a finite state machine and includes: 
+* Various situations where the object can be found during operation 
+* Transitions of the object from one state to the other in response to internal or external events / events 
+* Activities that may react to different events 
+This specific status chart concerns the Call Emergency object. It is a basic subject of the application so it was chosen to be studied in the diagram below. 
+![statechart diagram 1st](https://user-images.githubusercontent.com/33668598/35242749-2bd4c7d6-ffc3-11e7-81ee-495382391681.png)
+
+

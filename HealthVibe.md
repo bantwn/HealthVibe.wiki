@@ -1,4 +1,7 @@
 Welcome to the HealthVibe wiki!
+
+![healthvibe_image](https://user-images.githubusercontent.com/33668598/35245963-b6b8d39c-ffcd-11e7-98e5-15f53816b6c9.jpg)
+
 Users of this application are essentially divided into two categories: 
  * Patient users 
 *  Users-clinics 

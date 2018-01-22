@@ -11,4 +11,6 @@ Below are the graphs corresponding to this phase.
 
 # Use case diagramms (1st edition)
 The use case diagram shows the functional relationships between the perpetrators and the interaction between external users and the system. It does not describe procedures, actions, or successive system states. The purpose of the diagram is to define and describe the functional requirements of the system that are used during meetings with users to analyze the system and make common decisions. It also aims to provide a clear and consistent description of what the system should do.
+
+![use case 1st edition](https://user-images.githubusercontent.com/33668598/35240788-44b9a8d0-ffbd-11e7-8498-7886c044a41c.png)
  

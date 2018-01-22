@@ -1,0 +1,2 @@
+## Elaboration
+This phase explores the application's operation more extensively. More specifically, we will study how software requirements can be met. In order to better understand this phase we will use the following diagrams. 

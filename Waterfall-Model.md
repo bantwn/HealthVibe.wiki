@@ -1,5 +1,6 @@
-## Waterfall Model for HealtVIbe(UML- diagrams)
-# Inception
+## Waterfall Model for HealtVibe(UML- diagrams)-
+## Inception
+
 At this stage, the requirements of the system are written and it is, therefore, important to define the priorities, needs, and functions of the application. The basic requirements of the application are: 
 * Be properly structured 
 * Be clear to users 

@@ -28,5 +28,9 @@ State machine diagrams are used for a class to model the dynamic behavior of the
 * Activities that may react to different events 
 This specific status chart concerns the Call Emergency object. It is a basic subject of the application so it was chosen to be studied in the diagram below. 
 ![statechart diagram 1st](https://user-images.githubusercontent.com/33668598/35242749-2bd4c7d6-ffc3-11e7-81ee-495382391681.png)
+# Component diagram(1st edition)
+This diagram represents the structure of the code. Component is a physical code implementation unit. These diagrams represent the physical separation of the system. Furthermore, interconnections between components, including components, binary code components, and executable components, are represented. 
+![component diagram 1st](https://user-images.githubusercontent.com/33668598/35242961-ec9ba3a4-ffc3-11e7-89e1-5507a02673ab.png)
+
 
 
